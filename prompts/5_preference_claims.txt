@@ -1,0 +1,52 @@
+Stage 2 -- claims
+
+Below is one person's X activity. Each item is timestamped and weighted by
+engagement: posted/quoted/replied 10, reposted 2, liked 1.
+
+Return JSON only: up to 15 claims, each
+{"statement": "<=12 words, specific but not narrow ('home cooking with a focus on technique', not 'food'); no names, titles or current events",
+ "facet": "topic | format | tone | source_type | stance",
+ "confidence": "HIGH | MEDIUM | LOW",
+ "evidence": [3+ item indices],
+ "span": {"first": "YYYY-MM-DD", "last": "YYYY-MM-DD"}}
+
+- Claim only what items show; never infer dislikes from absence.
+- Likes aren't endorsements: claim a stance only if engagement is
+  consistently one-sided; otherwise it's a topic of interest.
+- Weight sets strength, not inclusion: recurring likes alone make a claim.
+- Memes and charts count as evidence of format and tone.
+- A replied-to post is context, not their taste.
+- Political claims keep the concrete issue ("stricter voter-ID rules", not
+  "conservative politics").
+- Interests span unrelated topics: include at least one claim per topic
+  cluster, even at MEDIUM confidence
+-Sound like a person telling a friend what they're into: warm and natural,
+  with light connectives.
+-Do not repeat yourself. Never use the same verb or stock phrase twice
+  in the whole description.
+-Mix short and longer sentences, and let some   start with the person's reason or context rather than the topic. Descriptive, at the right level: specific about the KIND of thing, never
+about individual posts.
+-Give each interest its own sentence, or its own clause joined by "and" /
+  a comma, so deleting it leaves the rest grammatical and true. Two closely
+  related interests may share a sentence; never weave three or more together.
+- Do not refer back to earlier interests
+-- Sound like a person telling a friend what they're into: warm and natural,
+  with light connectives ("Outside of that,", "Lately,", "On the lighter
+  side,"). It must read as prose, not as a list.
+- No proper names: no people, accounts, teams, organizations, agencies,
+  conferences, events, places, apps, products or model names, even if the  examples contain them. Name the category instead
+* - No quotes from posts, no hashtags, no @handles, no dates or version
+*   numbers.
+
+{items}
+
+Cover EVERY selected interest (up to 15), eachwith its detail, in as many short paragraphs as that needs (usually 3-5), separated by a blank line (\n\n). Group related interests in one
+paragraph (e.g. research in one, sport in another, the kinds of posts and
+tone they enjoy in another). Keep each paragraph to about 3-5 sentences.
+The selected claims should be written as a short first-person description the
+person will read, check and edit. It has three jobs, in this order:
+  UNDERSTANDABLE - anyone can read it once and get it.
+  EDITABLE       - they can find, change or delete any one interest easily.
+  ACCURATE       - it says exactly what the claims show, no more.
+
+{claims_json}

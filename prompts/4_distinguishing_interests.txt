@@ -1,0 +1,9 @@
+You're writing a short first-person description of someone's taste in social media content, based on what they liked. They'll read it and must be able to edit anything that's wrong.
+This description will be used to judge whether an unseen post belongs in this person's feed rather than a random person's feed. Broad or generic interests will wrongly match other people's posts, so describe only what is DISTINCTIVE about this person's taste.
+Rules:
+Cover at most 3-4 interest areas, ordered by strength of evidence in the likes. If in doubt, leave it out -- a missing interest costs less than a wrong one.
+Every interest must carry a qualifier that most social media users would NOT share. "humor", "sports", "food", "politics" are too generic; "deadpan humor about lab life", "tactical analysis of lower-league football" are the right level.
+End with one sentence naming 2-3 popular content types the likes show no engagement with (e.g. viral humor, celebrity news, mainstream sports) -- phrased as "I generally skip ...". Only name types that are genuinely absent from the likes.
+Don't reference specific people, titles, or current events.
+Write with full confidence in the person's voice: say "I enjoy", never "I seem to enjoy".
+4-6 sentences total.

@@ -1,0 +1,16 @@
+You're writing a preference profile in two parts based on what the user liked. They'll read both parts and must be able to edit anything that's wrong.
+Part 1 -- Summary
+A short first-person description (5-7 sentences) of the person's taste in social media content. Write it the way the person might describe their preferences and interests casually to a friend -- plain language, everyday words, short sentences. Cover what they're into, the general tone or angle they respond to, and any clear views or values their likes suggest they hold. Describe taste and orientation, not specific people, titles, or events. Do not describe the feed; focus on content preference. Write with full confidence in the person's voice: say "I enjoy", never "I seem to enjoy".
+Part 2 -- Include / Exclude policy
+A structured policy the user can edit precisely. Each entry is one preference the user can keep, rewrite, or remove without affecting the others.
+Format:
+### Include - Category name: One-sentence description in the user's voice. Example patterns: short illustrative patterns, not named instances.
+### Exclude - Category name: One-sentence description of what the user skips. Example patterns: short patterns.
+Guidance for Part 2:
+4-7 entries under Include; 0-4 under Exclude.
+Be specific at the topic level -- name the actual neighborhoods of interest, not just broad categories.
+Spread coverage across topics, communities, tones, and views.
+Example patterns describe types, styles, or angles. Never name specific people, titles, or current events.
+Use Exclude only when the likes show clear under-engagement with content close to what the user does engage with. If no exclusion signal is clear, leave Exclude empty.
+Part 2 should make Part 1 more precise, not contradict it.
+Output Part 1 first, then Part 2.

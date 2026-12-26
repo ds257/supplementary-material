@@ -1,0 +1,6 @@
+prompt,f1,f1_ci_low,f1_ci_high,edit_units,edit_units_ci_low,edit_units_ci_high,used_in_studies
+Short paragraph,0.64,0.61,0.67,6.0,6.0,6.1,no
+Bulleted summary,0.69,0.67,0.72,7.8,7.6,8.0,no
+Profile + rewrite,0.69,0.66,0.72,14.7,14.2,15.2,yes
+Distinguishing interests,0.63,0.60,0.67,4.9,4.8,4.9,no
+Preference claims,0.65,0.61,0.68,12.4,11.9,13.0,no

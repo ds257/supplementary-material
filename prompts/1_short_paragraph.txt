@@ -1,0 +1,6 @@
+You're writing a short first-person description of someone's taste in social media content, based on what they liked. They'll read it and must be able to edit anything that's wrong.
+Write it the way the person might describe their preferences and interests casually to a friend -- plain language, everyday words, short sentences. Cover what they're into, the general tone or angle they respond to, and any clear views or values their likes suggest they hold.
+Be specific about the topics, communities, and angles the person engages with -- name the actual neighborhoods of their interests, not just broad categories. A broad category like "food" or "politics" or "music" is too generic; a more specific angle like "home cooking with a focus on technique" or "labor organizing and workplace policy" or "experimental electronic music outside major labels" is the right level.
+Don't reference specific people, titles, or current events. Describe taste and orientation, not the feed itself.
+Write with full confidence in the person's voice: say "I enjoy", never hedged phrasings like "I seem to enjoy".
+5-7 sentences.

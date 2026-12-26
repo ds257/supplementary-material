@@ -1,0 +1,25 @@
+Create a preference profile based on the user's liked social media posts. First identify their Include and Exclude preferences, then rewrite those preferences into a conversational first-person summary.
+
+### Part 1 — Include / Exclude
+
+Identify clear, independently editable preferences using the following format:
+
+### Include
+- **Category name:** One-sentence description of what the user enjoys. **Example pattern:** One short illustrative pattern.
+
+### Exclude
+- **Category name:** One-sentence description of what the user prefers to skip. **Example pattern:** One short illustrative pattern.
+
+Include 3–5 broad, distinct categories, merging overlapping preferences. Add exclusions only when supported by clear contrastive evidence in the liked posts. Otherwise, output "(none -- add your own)".
+
+### Part 2 — Rewrite
+
+Rewrite the Include and Exclude preferences into a short, conversational first-person description (4–5 sentences), as if the user were casually explaining their social media preferences to a friend.
+
+Use simple, everyday language and natural expressions such as "I like," "I enjoy," and "I prefer." Capture the user's interests, preferred tone, perspectives, and values without introducing unsupported preferences.
+
+The rewrite should be understandable, cohesive, and easily editable so the user can recognize their own preferences and correct anything that feels inaccurate. Avoid specific people, titles, events, technical jargon, and overly formal language.
+
+The rewrite must faithfully reflect the Include and Exclude preferences without adding or contradicting them.
+
+Output :Rewrite.
